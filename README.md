@@ -134,6 +134,19 @@ This project demonstrates how SQL, Python and Power BI can be combined to transf
 
 It showcases the application of data analytics techniques to the renewable energy sector, particularly solar power plant performance monitoring.
 
+## Power BI Dashboard Preview
+
+### Page 1 – Solar Generation Overview
+![Solar Generation Overview](screenshots/page-1-solar-generation-overview.png)
+
+### Page 2 – Solar Performance Analysis
+![Solar Performance Analysis](screenshots/page-2-solar-performance-analysis.png)
+
+### Page 3 – Solar Anomaly Analysis
+![Solar Anomaly Analysis](screenshots/page-3-solar-anomaly-analysis.png)
+
+## Project Report
+[View the PDF Dashboard Report](Solar_Plant_Performance_Analytics.pdf)
 ---
 
 **Author:** Abhijeet Biswal  
