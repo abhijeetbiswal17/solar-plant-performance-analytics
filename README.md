@@ -148,7 +148,9 @@ It showcases the application of data analytics techniques to the renewable energ
 ## Project Report
 [View the PDF Dashboard Report](Solar_Plant_Performance_Analytics.pdf)
 ---
-
+- `sql/` – PostgreSQL scripts for database preparation, daily and monthly performance analysis, and analytical views.
+- `data/processed/` – Processed datasets used in Power BI.
+- `screenshots/` – Dashboard screenshots.
 **Author:** Abhijeet Biswal  
 **Domain:** Solar Energy Analytics | Data Analytics  
 **Tools:** PostgreSQL | Python | Power BI | Excel
